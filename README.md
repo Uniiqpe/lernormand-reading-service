@@ -1,0 +1,1 @@
+# lernormand-reading-service
